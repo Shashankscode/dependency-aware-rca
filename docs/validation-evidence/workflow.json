@@ -1,0 +1,83 @@
+{
+  "capturedAt": "2026-11-02T10:37:30.787Z",
+  "runId": "63cedcb8-6b96-415a-9aa8-c81b4faae873",
+  "incidentId": "64c4eed9-f8a2-4deb-b7b4-17911e5b00bf",
+  "prediction": {
+    "status": 201,
+    "predictionId": "fff4d5d7-37a1-4c7d-8760-6dbb6178f42a",
+    "bodyKeys": [
+      "predictionId",
+      "runId",
+      "incidentId",
+      "service",
+      "metric",
+      "currentValue",
+      "threshold",
+      "predictedValue",
+      "predictedCrossingTime",
+      "timeToThresholdSeconds",
+      "confidence",
+      "uncertainty",
+      "generatedAt",
+      "estimate",
+      "label",
+      "method",
+      "forecastHorizonSeconds"
+    ]
+  },
+  "recommend": {
+    "status": 201,
+    "remediationId": "cb36f314-82f4-4c87-a769-2363f6a1ff1b",
+    "remediationStatus": "pending_approval"
+  },
+  "beforeApproval": {
+    "status": 409,
+    "error": "Remediation must be approved before simulated execution"
+  },
+  "approve": {
+    "status": 200,
+    "statusValue": "approved"
+  },
+  "execute": {
+    "status": 200,
+    "statusValue": "completed"
+  },
+  "repeatedExecute": {
+    "status": 409,
+    "error": "Remediation must be approved before simulated execution"
+  },
+  "invalidOperations": {
+    "unknownIncident": {
+      "status": 404,
+      "error": "Scenario incident not found"
+    },
+    "unknownRemediation": {
+      "status": 404,
+      "error": "Remediation not found"
+    },
+    "invalidTransition": {
+      "status": 409,
+      "error": "Remediation must be pending approval for an operator decision"
+    }
+  },
+  "persisted": {
+    "status": 200,
+    "statusValue": "completed",
+    "auditEntries": 5
+  },
+  "audit": {
+    "status": 200,
+    "count": 9,
+    "actions": [
+      "recovery_verified",
+      "remediation_completed",
+      "remediation_executed",
+      "remediation_approved",
+      "remediation_recommended",
+      "scenario_run_completed",
+      "rca_ranking_generated",
+      "incident_created",
+      "scenario_run_created"
+    ]
+  }
+}

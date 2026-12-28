@@ -1,0 +1,14 @@
+{
+  "capturedAt": "2026-11-02T10:47:46.268Z",
+  "runId": "45c382dc-552e-4071-8191-5e80c831e6d4",
+  "incidentId": "7e154c65-70cc-4bf3-b042-e921c7f1c026",
+  "remediationId": "04e67ef5-8b4a-4b45-9aca-3078528893aa",
+  "status": "completed",
+  "counts": {
+    "telemetry": 792,
+    "run_telemetry": 793,
+    "remediations": 2
+  },
+  "telemetryRecordMismatches": 0,
+  "missingNormalizedTelemetry": 1
+}

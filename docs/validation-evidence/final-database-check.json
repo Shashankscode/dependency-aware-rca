@@ -1,0 +1,255 @@
+{
+  "capturedAt": "2026-11-02T10:48:25.486Z",
+  "counts": {
+    "scenario_runs": 3,
+    "scenario_run_telemetry": 793,
+    "telemetry": 793,
+    "alerts": 11,
+    "incidents": 3,
+    "components": 7,
+    "dependencies": 6,
+    "scenarios": 7,
+    "predictions": 1,
+    "remediations": 2,
+    "audit_logs": 22,
+    "evaluation_batches": 1,
+    "evaluation_results": 1
+  },
+  "telemetryRecordMismatches": 0,
+  "missingNormalizedTelemetry": 0,
+  "latestEvaluation": {
+    "evaluationId": "274054e2-c5a6-4015-97cb-922f427d4219",
+    "status": "completed",
+    "totalRuns": 1,
+    "completedRuns": 1,
+    "aggregateMetrics": {
+      "rcaMetrics": [
+        {
+          "method": "severity-only",
+          "detector": "threshold",
+          "runCount": 1,
+          "top1Accuracy": 1,
+          "top3Accuracy": 1,
+          "diagnosisLatencyMs": 36.692,
+          "meanReciprocalRank": 1
+        },
+        {
+          "method": "severity-plus-timing",
+          "detector": "threshold",
+          "runCount": 1,
+          "top1Accuracy": 1,
+          "top3Accuracy": 1,
+          "diagnosisLatencyMs": 0.638,
+          "meanReciprocalRank": 1
+        },
+        {
+          "method": "severity-timing-dependency",
+          "detector": "threshold",
+          "runCount": 1,
+          "top1Accuracy": 1,
+          "top3Accuracy": 1,
+          "diagnosisLatencyMs": 0.702,
+          "meanReciprocalRank": 1
+        },
+        {
+          "method": "full-rca",
+          "detector": "threshold",
+          "runCount": 1,
+          "top1Accuracy": 1,
+          "top3Accuracy": 1,
+          "diagnosisLatencyMs": 1.074,
+          "meanReciprocalRank": 1
+        }
+      ],
+      "detectorMetrics": [
+        {
+          "recall": 1,
+          "f1Score": 1,
+          "detector": "threshold",
+          "runCount": 1,
+          "precision": 1,
+          "falsePositiveRate": 0,
+          "detectionDelaySeconds": 0
+        }
+      ],
+      "alertCorrelation": {
+        "runCount": 1,
+        "rawAlertCount": 3,
+        "alertReductionRatio": 0.6667,
+        "groupedIncidentCount": 1
+      },
+      "detectorBreakdown": [
+        {
+          "detector": "threshold",
+          "rcaMetrics": [
+            {
+              "method": "severity-only",
+              "detector": "threshold",
+              "runCount": 1,
+              "top1Accuracy": 1,
+              "top3Accuracy": 1,
+              "diagnosisLatencyMs": 36.692,
+              "meanReciprocalRank": 1
+            },
+            {
+              "method": "severity-plus-timing",
+              "detector": "threshold",
+              "runCount": 1,
+              "top1Accuracy": 1,
+              "top3Accuracy": 1,
+              "diagnosisLatencyMs": 0.638,
+              "meanReciprocalRank": 1
+            },
+            {
+              "method": "severity-timing-dependency",
+              "detector": "threshold",
+              "runCount": 1,
+              "top1Accuracy": 1,
+              "top3Accuracy": 1,
+              "diagnosisLatencyMs": 0.702,
+              "meanReciprocalRank": 1
+            },
+            {
+              "method": "full-rca",
+              "detector": "threshold",
+              "runCount": 1,
+              "top1Accuracy": 1,
+              "top3Accuracy": 1,
+              "diagnosisLatencyMs": 1.074,
+              "meanReciprocalRank": 1
+            }
+          ],
+          "detectorMetrics": {
+            "recall": 1,
+            "f1Score": 1,
+            "runCount": 1,
+            "precision": 1,
+            "falsePositiveRate": 0,
+            "detectionDelaySeconds": 0
+          },
+          "alertCorrelation": {
+            "runCount": 1,
+            "rawAlertCount": 3,
+            "alertReductionRatio": 0.6667,
+            "groupedIncidentCount": 1
+          }
+        }
+      ],
+      "scenarioBreakdown": [
+        {
+          "rcaMetrics": [
+            {
+              "method": "severity-only",
+              "detector": "threshold",
+              "runCount": 1,
+              "top1Accuracy": 1,
+              "top3Accuracy": 1,
+              "diagnosisLatencyMs": 36.692,
+              "meanReciprocalRank": 1
+            },
+            {
+              "method": "severity-plus-timing",
+              "detector": "threshold",
+              "runCount": 1,
+              "top1Accuracy": 1,
+              "top3Accuracy": 1,
+              "diagnosisLatencyMs": 0.638,
+              "meanReciprocalRank": 1
+            },
+            {
+              "method": "severity-timing-dependency",
+              "detector": "threshold",
+              "runCount": 1,
+              "top1Accuracy": 1,
+              "top3Accuracy": 1,
+              "diagnosisLatencyMs": 0.702,
+              "meanReciprocalRank": 1
+            },
+            {
+              "method": "full-rca",
+              "detector": "threshold",
+              "runCount": 1,
+              "top1Accuracy": 1,
+              "top3Accuracy": 1,
+              "diagnosisLatencyMs": 1.074,
+              "meanReciprocalRank": 1
+            }
+          ],
+          "scenarioId": "CPU_GATEWAY_001",
+          "detectorMetrics": {
+            "recall": 1,
+            "f1Score": 1,
+            "runCount": 1,
+            "precision": 1,
+            "falsePositiveRate": 0,
+            "detectionDelaySeconds": 0
+          },
+          "alertCorrelation": {
+            "runCount": 1,
+            "rawAlertCount": 3,
+            "alertReductionRatio": 0.6667,
+            "groupedIncidentCount": 1
+          }
+        }
+      ],
+      "scenarioDetectorBreakdown": [
+        {
+          "detector": "threshold",
+          "rcaMetrics": [
+            {
+              "method": "severity-only",
+              "detector": "threshold",
+              "runCount": 1,
+              "top1Accuracy": 1,
+              "top3Accuracy": 1,
+              "diagnosisLatencyMs": 36.692,
+              "meanReciprocalRank": 1
+            },
+            {
+              "method": "severity-plus-timing",
+              "detector": "threshold",
+              "runCount": 1,
+              "top1Accuracy": 1,
+              "top3Accuracy": 1,
+              "diagnosisLatencyMs": 0.638,
+              "meanReciprocalRank": 1
+            },
+            {
+              "method": "severity-timing-dependency",
+              "detector": "threshold",
+              "runCount": 1,
+              "top1Accuracy": 1,
+              "top3Accuracy": 1,
+              "diagnosisLatencyMs": 0.702,
+              "meanReciprocalRank": 1
+            },
+            {
+              "method": "full-rca",
+              "detector": "threshold",
+              "runCount": 1,
+              "top1Accuracy": 1,
+              "top3Accuracy": 1,
+              "diagnosisLatencyMs": 1.074,
+              "meanReciprocalRank": 1
+            }
+          ],
+          "scenarioId": "CPU_GATEWAY_001",
+          "detectorMetrics": {
+            "recall": 1,
+            "f1Score": 1,
+            "runCount": 1,
+            "precision": 1,
+            "falsePositiveRate": 0,
+            "detectionDelaySeconds": 0
+          },
+          "alertCorrelation": {
+            "runCount": 1,
+            "rawAlertCount": 3,
+            "alertReductionRatio": 0.6667,
+            "groupedIncidentCount": 1
+          }
+        }
+      ]
+    }
+  }
+}
